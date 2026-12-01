@@ -2,7 +2,7 @@
 
 This repository contains the code and analysis scripts to reproduce the figures from the guide on the Voxelwise Encoding Model (VEM) framework:
 
-> Visconti di Oleggio Castello\*, M., Deniz\*, F., Dupré la Tour, T., & Gallant, J. L. (2025). Encoding models in functional magnetic resonance imaging: the Voxelwise Encoding Model framework. *eLife* (Reviewed Preprint). https://doi.org/10.7554/eLife.112570.1
+> Visconti di Oleggio Castello\*, M., Deniz\*, F., Dupré la Tour, T., & Gallant, J. L. (2026). Encoding models in functional magnetic resonance imaging: the Voxelwise Encoding Model framework. *eLife*, *15*, RP112570. https://doi.org/10.7554/eLife.112570.1
 > 
 > *equal contribution
 
@@ -129,8 +129,10 @@ If you use this code in your research, please cite:
   title={Encoding models in functional magnetic resonance imaging: the Voxelwise Encoding Model framework},
   author={{Visconti di Oleggio Castello}, Matteo and Deniz, Fatma and {Dupré la Tour}, Tom and Gallant, Jack L.},
   journal={eLife},
+  volume={15},
+  number={RP112570},
   note={Reviewed Preprint},
-  year={2025},
+  year={2026},
   doi={10.7554/eLife.112570.1},
   url={https://doi.org/10.7554/eLife.112570.1}
 }
