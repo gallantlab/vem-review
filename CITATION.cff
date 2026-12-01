@@ -43,7 +43,10 @@ preferred-citation:
     - family-names: "Gallant"
       given-names: "Jack L."
       orcid: "https://orcid.org/0000-0001-7273-1054"
-  journal: "PsyArXiv"
-  year: 2025
-  doi: "10.31234/osf.io/nt2jq_v1"
-  url: "https://doi.org/10.31234/osf.io/nt2jq_v1"
+  journal: "eLife"
+  volume: 15
+  number: "RP112570"
+  notes: "Reviewed Preprint"
+  year: 2026
+  doi: "10.7554/eLife.112570.1"
+  url: "https://doi.org/10.7554/eLife.112570.1"
